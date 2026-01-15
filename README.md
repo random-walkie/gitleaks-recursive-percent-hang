@@ -1,0 +1,1 @@
+# gitleaks-recursive-percent-hang
